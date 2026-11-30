@@ -63,3 +63,7 @@ To also delete its data, remove the `~/.notch-status` folder.
 This builds a universal app into `build/` and a DMG into `dist/`. It needs the Xcode command line tools.
 To sign and notarize, set `SIGN_ID` to your "Developer ID Application" identity and `NOTARY_PROFILE` to a
 `notarytool` keychain profile, then run the same command.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
